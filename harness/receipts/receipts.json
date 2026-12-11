@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T23:01:23.493Z",
-  "count": 1522,
+  "generatedAt": "2026-12-11T23:41:34.551Z",
+  "count": 1524,
   "receipts": [
     {
       "type": "campaign-execution",
@@ -23354,6 +23354,32 @@
       "positionLabel": "0xf3F9…2897",
       "threshold": 3000,
       "healthFactorBefore": "3842152725789455782336",
+      "healthFactorAfter": null,
+      "decision": "stand-down",
+      "action": "stand-down",
+      "txHash": null,
+      "status": "ok"
+    },
+    {
+      "type": "campaign-execution",
+      "timestamp": "2026-12-11T23:41:34.396Z",
+      "position": "0xf3F9aAbe2aC0Fd841DFfE116867ab76D2b582897",
+      "positionLabel": "0xf3F9…2897",
+      "threshold": 3000,
+      "healthFactorBefore": "3861226586762673781337",
+      "healthFactorAfter": null,
+      "decision": "stand-down",
+      "action": "stand-down",
+      "txHash": null,
+      "status": "ok"
+    },
+    {
+      "type": "campaign-execution",
+      "timestamp": "2026-12-11T23:41:34.545Z",
+      "position": "0xf3F9aAbe2aC0Fd841DFfE116867ab76D2b582897",
+      "positionLabel": "0xf3F9…2897",
+      "threshold": 3000,
+      "healthFactorBefore": "3861226586762673781337",
       "healthFactorAfter": null,
       "decision": "stand-down",
       "action": "stand-down",
